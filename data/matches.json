@@ -80,6 +80,16 @@
     "embed": "e3ecfcf9-b03e-4153-be2a-4b5c1ee020e6"
   },
   {
+    "date": "19. 12. 2026",
+    "time": "17:30",
+    "home": "BK KVIS Pardubice",
+    "away": "SK Slavia Praha ERA NBK",
+    "phase": "Základní část",
+    "us": "home",
+    "season": "2026/2027",
+    "embed": "e3ecfcf9-b03e-4153-be2a-4b5c1ee020e6"
+  },
+  {
     "date": "17. 12. 2026",
     "time": "17:15",
     "home": "NH Ostrava",
@@ -313,6 +323,16 @@
     "date": "10. 10. 2026",
     "time": "11:50",
     "home": "SK Slavia Praha",
+    "away": "BK KVIS Pardubice",
+    "phase": "Základní část",
+    "us": "away",
+    "season": "2026/2027",
+    "embed": "10f6d300-978e-4177-8dbc-ff5ec3f5612b"
+  },
+  {
+    "date": "10. 10. 2026",
+    "time": "11:50",
+    "home": "SK Slavia Praha ERA NBK",
     "away": "BK KVIS Pardubice",
     "phase": "Základní část",
     "us": "away",
@@ -810,6 +830,16 @@
     "embed": "14b30e90-8762-45d2-8aea-b3b1ca0c5d88"
   },
   {
+    "date": "6. 12. 2025",
+    "time": "18:30",
+    "home": "BK KVIS Pardubice",
+    "away": "SK Slavia Praha ERA NBK",
+    "phase": "Základní část",
+    "us": "home",
+    "season": "2025/2026",
+    "embed": "14b30e90-8762-45d2-8aea-b3b1ca0c5d88"
+  },
+  {
     "date": "22. 11. 2025",
     "time": "16:00",
     "home": "BK KVIS Pardubice",
@@ -903,6 +933,16 @@
     "date": "8. 10. 2025",
     "time": "17:50",
     "home": "SK Slavia Praha",
+    "away": "BK KVIS Pardubice",
+    "phase": "Základní část",
+    "us": "away",
+    "season": "2025/2026",
+    "embed": "6ad6d666-814c-4e23-9ad9-d4d2931fcea3"
+  },
+  {
+    "date": "8. 10. 2025",
+    "time": "17:50",
+    "home": "SK Slavia Praha ERA NBK",
     "away": "BK KVIS Pardubice",
     "phase": "Základní část",
     "us": "away",
